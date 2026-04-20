@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_bg">
+
+    <!-- CENTER CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="20dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/bg_card">
+
+        <!-- CIRCULAR LOADER -->
+
+        <!-- TITLE -->
+
+        <!-- SUBTITLE -->
+
+        <ImageView
+            android:id="@+id/aiRobot"
+            android:layout_width="233dp"
+            android:layout_height="253dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ai_robot" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="Analyzing Image..."
+            android:textColor="#1D1B20"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- STATUS LIST -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Please wait while AI understands your image"
+            android:textColor="#666666"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp">
+
+            <!-- STEP 1 -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical">
+
+                <!-- ICON (Tick / Circle) -->
+                <TextView
+                    android:id="@+id/iconStep1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="○"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"/>
+
+                <!-- TEXT -->
+                <TextView
+                    android:id="@+id/step1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="  Detecting Objects..."
+                    android:textSize="15sp"
+                    android:textColor="#1D1B20"/>
+            </LinearLayout>
+
+            <!-- STEP 2 -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical">
+
+                <!-- ICON -->
+                <TextView
+                    android:id="@+id/iconStep2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="○"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"/>
+
+                <!-- TEXT -->
+                <TextView
+                    android:id="@+id/step2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="  Generating Caption..."
+                    android:textSize="15sp"
+                    android:textColor="#1D1B20"/>
+            </LinearLayout>
+
+            <!-- STEP 3 -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- ICON -->
+                <TextView
+                    android:id="@+id/iconStep3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="○"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"/>
+
+                <!-- TEXT -->
+                <TextView
+                    android:id="@+id/step3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="  Preparing Output..."
+                    android:textSize="15sp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
